@@ -1,0 +1,1582 @@
+path,label,class_name,split,capture_group
+dataset/negative/background/20261219_114253.jpg,0,negative,testing,capture_20261219_1142
+dataset/negative/background/20261219_114255.jpg,0,negative,testing,capture_20261219_1142
+dataset/negative/background/20261219_114257.jpg,0,negative,testing,capture_20261219_1142
+dataset/negative/background/20261219_124708_001_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_002_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_003_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_004_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_005_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_006_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_007_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_008_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_009_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_010_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_011_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_012_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_013_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_014_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_015_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_016_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_017_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_018_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_019_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_020_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_021_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124708_022_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_001_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_002_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_003_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_004_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_005_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_006_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_007_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_008_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_009_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_010_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_011_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_012_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_013_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_014_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124720_015_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_001_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_002_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_003_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_004_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_005_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_006_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_007_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_008_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_009_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_010_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_011_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_012_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_013_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_014_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_015_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_016_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_017_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_018_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_019_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_020_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_021_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_022_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/background/20261219_124737_023_saved.jpg,0,negative,testing,capture_20261219_1247
+dataset/negative/gear/20261219_231102.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261219_231108.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261219_231116.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261219_231118.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261219_231119.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261219_231121.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261219_231123.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261219_231124.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261219_231126.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261219_231128.jpg,0,negative,testing,capture_20261219_2311
+dataset/negative/gear/20261220_103600.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103606.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103608.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103611.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103613.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103616.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103621.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103625.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103628.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103632.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103634.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103636.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103638.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103641.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103649.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103650.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103652.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103654.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103656.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103657.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103659.jpg,0,negative,testing,capture_20261220_1036
+dataset/negative/gear/20261220_103700.jpg,0,negative,testing,capture_20261220_1037
+dataset/negative/gear/20261220_103703.jpg,0,negative,testing,capture_20261220_1037
+dataset/negative/gear/20261220_103704.jpg,0,negative,testing,capture_20261220_1037
+dataset/negative/gear/20261220_103705.jpg,0,negative,testing,capture_20261220_1037
+dataset/negative/gear/20261220_103707.jpg,0,negative,testing,capture_20261220_1037
+dataset/negative/gear/20261220_103709.jpg,0,negative,testing,capture_20261220_1037
+dataset/negative/gear/20261220_103710.jpg,0,negative,testing,capture_20261220_1037
+dataset/negative/name card/20261219_001034.jpg,0,negative,testing,capture_20261219_0010
+dataset/negative/one side opened wrench/20261220_102704.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102706.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102708.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102726.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102728.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102730.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102732.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102733.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102735.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102744.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102746.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102747.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102749.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102750.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102752.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102754.jpg,0,negative,testing,capture_20261220_1027
+dataset/negative/one side opened wrench/20261220_102949.jpg,0,negative,testing,capture_20261220_1029
+dataset/negative/one side opened wrench/20261220_102951.jpg,0,negative,testing,capture_20261220_1029
+dataset/negative/one side opened wrench/20261220_102953.jpg,0,negative,testing,capture_20261220_1029
+dataset/negative/one side opened wrench/20261220_102955.jpg,0,negative,testing,capture_20261220_1029
+dataset/negative/purse/20261220_104013 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104015 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104016 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104019 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104022 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104023 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104024 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104025 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104042 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104045 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104050 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104051 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104053 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/negative/purse/20261220_104055 (1).jpg,0,negative,testing,capture_20261220_1040
+dataset/with wrench/20261218_224559.jpg,1,with wrench,testing,capture_20261218_2245
+dataset/with wrench/20261219_001009.jpg,1,with wrench,testing,capture_20261219_0010
+dataset/with wrench/20261219_001014.jpg,1,with wrench,testing,capture_20261219_0010
+dataset/with wrench/20261219_001017.jpg,1,with wrench,testing,capture_20261219_0010
+dataset/with wrench/20261219_001023.jpg,1,with wrench,testing,capture_20261219_0010
+dataset/with wrench/20261219_001027.jpg,1,with wrench,testing,capture_20261219_0010
+dataset/with wrench/20261219_001039.jpg,1,with wrench,testing,capture_20261219_0010
+dataset/with wrench/20261219_101656.jpg,1,with wrench,testing,capture_20261219_1016
+dataset/with wrench/20261219_102600.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102605.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102608.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102612.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102615.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102617.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102620.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102622.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102625.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102629.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_102634.jpg,1,with wrench,testing,capture_20261219_1026
+dataset/with wrench/20261219_104300.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104301.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104303.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104304.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104306.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104307.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104309.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104313.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104315.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104319.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104321.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104323.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104326.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104327.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104329.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104330.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104335.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104337.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104340.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104342.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104350.jpg,1,with wrench,testing,capture_20261219_1043
+dataset/with wrench/20261219_104401.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104404.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104406.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104411.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104412.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104415.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104416.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104423.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104425.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104427.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104428.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104429.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104430.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104434.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104436.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104438.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104442.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104448.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104450.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_104452.jpg,1,with wrench,testing,capture_20261219_1044
+dataset/with wrench/20261219_105158.jpg,1,with wrench,testing,capture_20261219_1051
+dataset/with wrench/20261219_105809.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105811.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105813.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105816.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105818.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105819.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105821.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105822.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105824.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105826.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105827.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105829.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105830.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105832.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105834.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105836.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105837.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105839.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_105840.jpg,1,with wrench,testing,capture_20261219_1058
+dataset/with wrench/20261219_110048.jpg,1,with wrench,testing,capture_20261219_1100
+dataset/with wrench/20261219_110050.jpg,1,with wrench,testing,capture_20261219_1100
+dataset/with wrench/20261219_110052.jpg,1,with wrench,testing,capture_20261219_1100
+dataset/with wrench/20261219_110057.jpg,1,with wrench,testing,capture_20261219_1100
+dataset/with wrench/20261219_110058.jpg,1,with wrench,testing,capture_20261219_1100
+dataset/with wrench/20261219_110303.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110305.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110306.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110311.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110312.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110314.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110316.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110318.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110320.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110321.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110324.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110327.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110330.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110332.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110335.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/with wrench/20261219_110346.jpg,1,with wrench,testing,capture_20261219_1103
+dataset/negative/background/20261219_101913.jpg,0,negative,train,capture_20261219_1019
+dataset/negative/background/20261219_114300.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114303.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114306.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114309.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114316.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114317.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114319.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114320.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114322.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114323.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114325.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114328.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114329.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114330.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114331.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114332(0).jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114332.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114334.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114335.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114337.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114349.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114357.jpg,0,negative,train,capture_20261219_1143
+dataset/negative/background/20261219_114500.jpg,0,negative,train,capture_20261219_1145
+dataset/negative/background/20261219_114501.jpg,0,negative,train,capture_20261219_1145
+dataset/negative/background/20261219_114522.jpg,0,negative,train,capture_20261219_1145
+dataset/negative/background/20261219_114527.jpg,0,negative,train,capture_20261219_1145
+dataset/negative/background/20261219_114529.jpg,0,negative,train,capture_20261219_1145
+dataset/negative/background/20261219_123906_001_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_002_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_003_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_004_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_005_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_006_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_007_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_008_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_009_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_010_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_011_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_012_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123906_013_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123914_001_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123914_002_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123914_003_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123914_004_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123914_005_saved.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123919.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_123925.jpg,0,negative,train,capture_20261219_1239
+dataset/negative/background/20261219_124003_001_saved.jpg,0,negative,train,capture_20261219_1240
+dataset/negative/background/20261219_124003_002_saved.jpg,0,negative,train,capture_20261219_1240
+dataset/negative/background/20261219_124003_003_saved.jpg,0,negative,train,capture_20261219_1240
+dataset/negative/background/20261219_124003_004_saved.jpg,0,negative,train,capture_20261219_1240
+dataset/negative/background/20261219_124003_005_saved.jpg,0,negative,train,capture_20261219_1240
+dataset/negative/background/20261219_124003_006_saved.jpg,0,negative,train,capture_20261219_1240
+dataset/negative/background/20261219_124003_007_saved.jpg,0,negative,train,capture_20261219_1240
+dataset/negative/background/20261219_124003_008_saved.jpg,0,negative,train,capture_20261219_1240
+dataset/negative/background/20261219_124418_001_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_002_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_003_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_004_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_005_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_006_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_007_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_008_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_009_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_010_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_011_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_012_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_013_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_014_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_015_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_016_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_017_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_018_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_019_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_020_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_021_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124418_022_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_001_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_002_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_003_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_004_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_005_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_006_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_007_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_008_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_009_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_010_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_011_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_012_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_013_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_014_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_015_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_016_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_017_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_018_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_019_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_020_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_021_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_022_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_023_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_024_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_025_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_026_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_027_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_028_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_029_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124424_030_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124430_001_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124430_002_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124430_003_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124430_004_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124430_005_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124430_006_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124430_007_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124430_008_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124430_009_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_001_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_002_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_003_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_004_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_005_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_006_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_007_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_008_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_009_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_010_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_011_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_012_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_013_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_014_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_015_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_016_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_017_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_018_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_019_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_020_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_021_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_022_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_023_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_024_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_025_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124437_026_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_001_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_002_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_003_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_004_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_005_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_006_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_007_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_008_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_009_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_010_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_011_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_012_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_013_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_014_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_015_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_016_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_017_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_018_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_019_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_020_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_021_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_022_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_023_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_024_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_025_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_026_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_027_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_028_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_029_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124452_030_saved.jpg,0,negative,train,capture_20261219_1244
+dataset/negative/background/20261219_124500_001_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_002_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_003_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_004_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_005_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_006_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_007_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_008_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_009_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_010_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_011_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_012_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_013_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_014_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_015_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_016_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_017_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_018_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_019_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_020_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_021_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_022_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_023_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_024_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_025_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_026_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_027_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_028_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_029_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124500_030_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_001_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_002_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_003_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_004_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_005_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_006_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_007_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_008_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_009_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_010_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_011_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_012_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_013_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_014_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124513_015_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_001_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_002_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_003_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_004_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_005_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_006_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_007_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_008_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_009_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_010_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_011_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_012_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_013_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_014_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_015_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_016_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_017_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_018_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_019_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_020_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_021_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_022_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_023_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_024_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_025_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_026_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124524_027_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_001_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_002_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_003_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_004_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_005_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_006_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_007_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_008_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_009_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_010_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_011_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_012_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_013_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_014_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_015_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_016_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_017_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_018_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_019_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_020_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_021_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_022_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_023_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_024_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124539_025_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_001_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_002_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_003_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_004_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_005_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_006_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_007_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_008_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_009_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_010_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_011_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_012_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_013_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_014_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_015_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_016_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_017_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_018_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_019_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_020_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_021_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_022_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124545_023_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_001_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_002_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_003_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_004_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_005_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_006_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_007_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_008_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_009_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_010_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_011_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_012_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_013_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_014_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_015_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_016_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_017_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_018_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_019_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_020_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_021_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_022_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_023_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_024_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_025_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124555_026_saved.jpg,0,negative,train,capture_20261219_1245
+dataset/negative/background/20261219_124603_001_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_002_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_003_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_004_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_005_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_006_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_007_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_008_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_009_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_010_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_011_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_012_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_013_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_014_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_015_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124603_016_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_001_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_002_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_003_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_004_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_005_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_006_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_007_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_008_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_009_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_010_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_011_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_012_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_013_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_014_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_015_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_016_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_017_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_018_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_019_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_020_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_021_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_022_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_023_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_024_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_025_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_026_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_027_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_028_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_029_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124614_030_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_001_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_002_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_003_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_004_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_005_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_006_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_007_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_008_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_009_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_010_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_011_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_012_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_013_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_014_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_015_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_016_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_017_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_018_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_019_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_020_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_021_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_022_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_023_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_024_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_025_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_026_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_027_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_028_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_029_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124627_030_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_001_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_002_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_003_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_004_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_005_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_006_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_007_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_008_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_009_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_010_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_011_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_012_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_013_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_014_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_015_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_016_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_017_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_018_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_019_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_020_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_021_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_022_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_023_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_024_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124637_025_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_001_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_002_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_003_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_004_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_005_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_006_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_007_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_008_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_009_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_010_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_011_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_012_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_013_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_014_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_015_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_016_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_017_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_018_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_019_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_020_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_021_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_022_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_023_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_024_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_025_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_026_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_027_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_028_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_029_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124643_030_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_001_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_002_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_003_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_004_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_005_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_006_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_007_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_008_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_009_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_010_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_011_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_012_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_013_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_014_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_015_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_016_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_017_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_018_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_019_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_020_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_021_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_022_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_023_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_024_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_025_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_026_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_027_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_028_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_029_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/background/20261219_124653_030_saved.jpg,0,negative,train,capture_20261219_1246
+dataset/negative/gear/20261219_230845.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/gear/20261219_230847.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/gear/20261219_230849.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/gear/20261219_230851.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/gear/20261219_230853.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/gear/20261219_230855.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/gear/20261219_230858.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/gear/20261219_230902.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230904.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230921.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230925.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230927.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230929.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230932.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230934.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230937.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230938.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230941.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230942.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261219_230943.jpg,0,negative,train,capture_20261219_2309
+dataset/negative/gear/20261220_103504.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103505.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103507.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103509.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103512.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103513.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103515.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103517.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103518.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103520.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103524.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103526.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103527.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103529.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103531.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103532.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103533.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103535.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103536.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103537.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103538.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103539.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103550.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103552.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103556.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/gear/20261220_103558.jpg,0,negative,train,capture_20261220_1035
+dataset/negative/hand/20261219_114618.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114619.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114620.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114621.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114622.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114624.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114625.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114626.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114628.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114631.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114632.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114633.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114634.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114635.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114636.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114637.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114639.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114640(0).jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114640.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114641.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114643(0).jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114643.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114644.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114645.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114646.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114647(0).jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114647.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114648.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114649(0).jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114649.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114650(0).jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114650.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114651.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114652.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114653(0).jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114653.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114654.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114655.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114656(0).jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114656.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114657.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114658.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114659(0).jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114659.jpg,0,negative,train,capture_20261219_1146
+dataset/negative/hand/20261219_114700.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114701.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114702.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114731.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114733.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114735.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114736.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114737.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114738.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114739.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114741.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114742(0).jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114742.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114743.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/hand/20261219_114744.jpg,0,negative,train,capture_20261219_1147
+dataset/negative/laptop charger/20261219_114504.jpg,0,negative,train,capture_20261219_1145
+dataset/negative/laptop charger/20261219_114512.jpg,0,negative,train,capture_20261219_1145
+dataset/negative/laptop/20261219_231218.jpg,0,negative,train,capture_20261219_2312
+dataset/negative/laptop/20261219_231223.jpg,0,negative,train,capture_20261219_2312
+dataset/negative/laptop/20261219_231228.jpg,0,negative,train,capture_20261219_2312
+dataset/negative/name card/20261219_101918.jpg,0,negative,train,capture_20261219_1019
+dataset/negative/one side opened wrench/20261219_230800.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230802.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230804.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230805.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230807.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230809.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230811.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230813.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230816.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230817.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230819.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230820.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230822.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230825.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230828.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261219_230829.jpg,0,negative,train,capture_20261219_2308
+dataset/negative/one side opened wrench/20261220_102648.jpg,0,negative,train,capture_20261220_1026
+dataset/negative/one side opened wrench/20261220_102805.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102807.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102810.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102811.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102816.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102820.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102825.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102833.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102839.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102842.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102845.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102847.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102849.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102850.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102852.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_102854.jpg,0,negative,train,capture_20261220_1028
+dataset/negative/one side opened wrench/20261220_103000.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103001.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103002.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103004.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103005.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103007.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103013.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103016.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103018.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103022.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103023.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103025(0).jpg,0,negative,train,capture_20261220_1030
+dataset/negative/one side opened wrench/20261220_103025.jpg,0,negative,train,capture_20261220_1030
+dataset/negative/phone cover/20261219_104212.jpg,0,negative,train,capture_20261219_1042
+dataset/with wrench/20261218_224735.jpg,1,with wrench,train,capture_20261218_2247
+dataset/with wrench/20261218_224815.jpg,1,with wrench,train,capture_20261218_2248
+dataset/with wrench/20261218_224832.jpg,1,with wrench,train,capture_20261218_2248
+dataset/with wrench/20261218_225127.jpg,1,with wrench,train,capture_20261218_2251
+dataset/with wrench/20261218_225131.jpg,1,with wrench,train,capture_20261218_2251
+dataset/with wrench/20261218_225141.jpg,1,with wrench,train,capture_20261218_2251
+dataset/with wrench/20261218_225210.jpg,1,with wrench,train,capture_20261218_2252
+dataset/with wrench/20261218_225211.jpg,1,with wrench,train,capture_20261218_2252
+dataset/with wrench/20261218_225216.jpg,1,with wrench,train,capture_20261218_2252
+dataset/with wrench/20261219_000625.jpg,1,with wrench,train,capture_20261219_0006
+dataset/with wrench/20261219_000632.jpg,1,with wrench,train,capture_20261219_0006
+dataset/with wrench/20261219_000656.jpg,1,with wrench,train,capture_20261219_0006
+dataset/with wrench/20261219_000657.jpg,1,with wrench,train,capture_20261219_0006
+dataset/with wrench/20261219_000702.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000707.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000712.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000716.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000721.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000725.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000729.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000736.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000740.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000744.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000748.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000752.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000759.jpg,1,with wrench,train,capture_20261219_0007
+dataset/with wrench/20261219_000804.jpg,1,with wrench,train,capture_20261219_0008
+dataset/with wrench/20261219_000807.jpg,1,with wrench,train,capture_20261219_0008
+dataset/with wrench/20261219_000812.jpg,1,with wrench,train,capture_20261219_0008
+dataset/with wrench/20261219_101543.jpg,1,with wrench,train,capture_20261219_1015
+dataset/with wrench/20261219_101551.jpg,1,with wrench,train,capture_20261219_1015
+dataset/with wrench/20261219_101755.jpg,1,with wrench,train,capture_20261219_1017
+dataset/with wrench/20261219_101824.jpg,1,with wrench,train,capture_20261219_1018
+dataset/with wrench/20261219_101847.jpg,1,with wrench,train,capture_20261219_1018
+dataset/with wrench/20261219_101851.jpg,1,with wrench,train,capture_20261219_1018
+dataset/with wrench/20261219_101906.jpg,1,with wrench,train,capture_20261219_1019
+dataset/with wrench/20261219_102216.jpg,1,with wrench,train,capture_20261219_1022
+dataset/with wrench/20261219_102225.jpg,1,with wrench,train,capture_20261219_1022
+dataset/with wrench/20261219_102236.jpg,1,with wrench,train,capture_20261219_1022
+dataset/with wrench/20261219_102251.jpg,1,with wrench,train,capture_20261219_1022
+dataset/with wrench/20261219_102309.jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102321.jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102336.jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102339.jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102342.jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102347.jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102355.jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102357.jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102358(0).jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102358.jpg,1,with wrench,train,capture_20261219_1023
+dataset/with wrench/20261219_102403.jpg,1,with wrench,train,capture_20261219_1024
+dataset/with wrench/20261219_102407.jpg,1,with wrench,train,capture_20261219_1024
+dataset/with wrench/20261219_102456.jpg,1,with wrench,train,capture_20261219_1024
+dataset/with wrench/20261219_102459.jpg,1,with wrench,train,capture_20261219_1024
+dataset/with wrench/20261219_102503.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102507.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102510.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102514.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102522.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102525.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102529.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102532.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102538.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102541.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102546.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102551.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_102554.jpg,1,with wrench,train,capture_20261219_1025
+dataset/with wrench/20261219_103802.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103804.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103808.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103810.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103812.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103814.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103816.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103817.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103818.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103820.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103822.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103824.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103827.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103847.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103850.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103854.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103858.jpg,1,with wrench,train,capture_20261219_1038
+dataset/with wrench/20261219_103902.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103906.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103913.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103915.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103923.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103926.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103928.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103931.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103933.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103936.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103938.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103940.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103942.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103945.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103947.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103949.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103952.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103954.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_103956.jpg,1,with wrench,train,capture_20261219_1039
+dataset/with wrench/20261219_104242.jpg,1,with wrench,train,capture_20261219_1042
+dataset/with wrench/20261219_104245.jpg,1,with wrench,train,capture_20261219_1042
+dataset/with wrench/20261219_104249.jpg,1,with wrench,train,capture_20261219_1042
+dataset/with wrench/20261219_104250.jpg,1,with wrench,train,capture_20261219_1042
+dataset/with wrench/20261219_104252.jpg,1,with wrench,train,capture_20261219_1042
+dataset/with wrench/20261219_104253.jpg,1,with wrench,train,capture_20261219_1042
+dataset/with wrench/20261219_104254.jpg,1,with wrench,train,capture_20261219_1042
+dataset/with wrench/20261219_104256.jpg,1,with wrench,train,capture_20261219_1042
+dataset/with wrench/20261219_104257.jpg,1,with wrench,train,capture_20261219_1042
+dataset/with wrench/20261219_105002.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105005.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105007.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105009.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105010.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105012.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105014.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105015.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105016.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105018.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105019.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105020.jpg,1,with wrench,train,capture_20261219_1050
+dataset/with wrench/20261219_105200.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105204.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105205.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105212.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105214.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105216.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105221.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105224.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105226.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105228.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105230.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105232.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105235.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105237.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105239.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105242.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105245.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105248.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105250.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105252.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105255.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105258.jpg,1,with wrench,train,capture_20261219_1052
+dataset/with wrench/20261219_105400.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105403.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105406.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105408.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105410.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105412.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105415.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105417.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105422.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105425.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105427.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105430.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105434.jpg,1,with wrench,train,capture_20261219_1054
+dataset/with wrench/20261219_105556.jpg,1,with wrench,train,capture_20261219_1055
+dataset/with wrench/20261219_105600.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105602.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105604.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105606.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105607.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105610.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105612.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105614.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105619.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105621.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105623.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105625.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105627.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105629.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105631.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105633.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105634.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105636.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105638.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105640.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105643.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105645.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105647.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105650.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105652.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105653.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105655.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105657.jpg,1,with wrench,train,capture_20261219_1056
+dataset/with wrench/20261219_105700.jpg,1,with wrench,train,capture_20261219_1057
+dataset/with wrench/20261219_105713.jpg,1,with wrench,train,capture_20261219_1057
+dataset/with wrench/20261219_105715.jpg,1,with wrench,train,capture_20261219_1057
+dataset/with wrench/20261219_105718.jpg,1,with wrench,train,capture_20261219_1057
+dataset/with wrench/20261219_105719.jpg,1,with wrench,train,capture_20261219_1057
+dataset/with wrench/20261219_110100.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110102.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110106.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110110.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110112.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110113.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110115.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110118.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110121.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110122.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110126.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110128.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110130.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110135.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110137.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110138.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110140.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110141.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110143.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110146.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110148.jpg,1,with wrench,train,capture_20261219_1101
+dataset/with wrench/20261219_110241.jpg,1,with wrench,train,capture_20261219_1102
+dataset/with wrench/20261219_110243.jpg,1,with wrench,train,capture_20261219_1102
+dataset/with wrench/20261219_110246.jpg,1,with wrench,train,capture_20261219_1102
+dataset/with wrench/20261219_110248.jpg,1,with wrench,train,capture_20261219_1102
+dataset/with wrench/20261219_110249.jpg,1,with wrench,train,capture_20261219_1102
+dataset/with wrench/20261219_110252.jpg,1,with wrench,train,capture_20261219_1102
+dataset/with wrench/20261219_110254.jpg,1,with wrench,train,capture_20261219_1102
+dataset/with wrench/20261219_110258.jpg,1,with wrench,train,capture_20261219_1102
+dataset/with wrench/20261219_115304.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115306(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115306.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115307(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115307(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115307(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115307.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115308(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115308(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115308(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115308.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115309(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115309(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115309(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115309(3).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115309.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115310(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115310(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115310(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115310.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115311(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115311(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115311(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115311.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115312(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115312(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115312(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115312.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115313(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115313(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115313.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115330(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115330(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115330.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115331(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115331(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115331(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115331.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115332(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115332(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115332.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115335(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115335(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115335(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115335.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115336(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115336(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115336(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115336.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115337(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115337(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115337(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115337.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115338(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115338(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115338(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115338(3).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115338.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115339(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115339(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115339(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115339.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115342(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115342(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115342(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115342.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115343(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115343(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115343(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115343.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115344(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115344(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115344(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115344.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115347(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115347(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115347(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115347.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115348(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115348(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115348(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115348.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115349(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115349(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115349(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115349.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115350.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115352(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115352(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115352(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115352.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115353(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115353(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115353(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115353.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115354(0).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115354(1).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115354(2).jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115354.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115355.jpg,1,with wrench,train,capture_20261219_1153
+dataset/with wrench/20261219_115930.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115931(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115931.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115932(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115932.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115933.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115934(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115934(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115934.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115935(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115935.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115936(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115936.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115941(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115941.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115942(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115942(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115942.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115943(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115943.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115944(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115944(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115944.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115945(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115945(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115945.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115949(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115949(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115949.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115950(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115950.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115953(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115953.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115954(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115954(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115954(2).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115954.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115955(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115955(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115955(2).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115955.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115956(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115956(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115956(2).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115956.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115957(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115957(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115957.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115958(0).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115958(1).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115958(2).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115958(3).jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_115958.jpg,1,with wrench,train,capture_20261219_1159
+dataset/with wrench/20261219_120019(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120019.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120020(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120020(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120020.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120021(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120021(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120021(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120021.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120025(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120025(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120025.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120026(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120026(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120026(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120026.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120027(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120027(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120027(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120027.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120033(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120033(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120033(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120033.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120034(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120034(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120034(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120034.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120035(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120035(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120035(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120035.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120036(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120036(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120036(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120036(3).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120036.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120037(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120037(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120037(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120037.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120040(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120040.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120041(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120041(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120041(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120041.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120042(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120042(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120042(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120042(3).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120042.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120043(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120043(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120043(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120043.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120044(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120044(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120044(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120044.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120047(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120047.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120048(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120048(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120048(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120048.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120049(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120049(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120049(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120049(3).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120049.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120053(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120053(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120053(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120053.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120054(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120054(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120054(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120054.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120055(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120055(1).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120055(2).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120055.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120056(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120056.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120059(0).jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120059.jpg,1,with wrench,train,capture_20261219_1200
+dataset/with wrench/20261219_120100(0).jpg,1,with wrench,train,capture_20261219_1201
+dataset/with wrench/20261219_120100(1).jpg,1,with wrench,train,capture_20261219_1201
+dataset/with wrench/20261219_120100(2).jpg,1,with wrench,train,capture_20261219_1201
+dataset/with wrench/20261219_120100.jpg,1,with wrench,train,capture_20261219_1201
+dataset/with wrench/20261219_120101(0).jpg,1,with wrench,train,capture_20261219_1201
+dataset/with wrench/20261219_120101(1).jpg,1,with wrench,train,capture_20261219_1201
+dataset/with wrench/20261219_120101.jpg,1,with wrench,train,capture_20261219_1201
+dataset/negative/background/20261219_104010.jpg,0,negative,validation,capture_20261219_1040
+dataset/negative/background/20261219_104024.jpg,0,negative,validation,capture_20261219_1040
+dataset/negative/background/20261219_104026.jpg,0,negative,validation,capture_20261219_1040
+dataset/negative/background/20261219_104027.jpg,0,negative,validation,capture_20261219_1040
+dataset/negative/background/20261219_114408.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114417.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114418.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114422.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114425.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114429.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114431.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114436.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114440.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114442.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114443.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114445.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114446.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114449.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114450.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114452.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114454.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114457.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_114458.jpg,0,negative,validation,capture_20261219_1144
+dataset/negative/background/20261219_123836_001_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_002_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_003_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_004_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_005_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_006_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_007_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_008_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_009_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_010_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_011_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_012_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123836_013_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123845_001_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123845_002_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123845_003_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123845_004_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123845_005_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123845_006_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123854_001_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123854_002_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123854_003_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123854_004_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123854_005_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123854_006_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123854_007_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123859_001_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123859_002_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123859_003_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123859_004_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123859_005_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123859_006_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_123859_007_saved.jpg,0,negative,validation,capture_20261219_1238
+dataset/negative/background/20261219_124820_001_saved.jpg,0,negative,validation,capture_20261219_1248
+dataset/negative/background/20261219_124820_002_saved.jpg,0,negative,validation,capture_20261219_1248
+dataset/negative/background/20261219_124820_003_saved.jpg,0,negative,validation,capture_20261219_1248
+dataset/negative/background/20261219_124820_004_saved.jpg,0,negative,validation,capture_20261219_1248
+dataset/negative/background/20261219_124820_005_saved.jpg,0,negative,validation,capture_20261219_1248
+dataset/negative/background/20261219_124820_006_saved.jpg,0,negative,validation,capture_20261219_1248
+dataset/negative/gear/20261219_231035.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231037.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231040.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231042.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231044.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231046.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231048.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231049.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231051.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231054.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231056.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/gear/20261219_231058.jpg,0,negative,validation,capture_20261219_2310
+dataset/negative/laptop charger/20261219_103648.jpg,0,negative,validation,capture_20261219_1036
+dataset/negative/name card/20261218_224630.jpg,0,negative,validation,capture_20261218_2246
+dataset/negative/name card/20261219_104014.jpg,0,negative,validation,capture_20261219_1040
+dataset/negative/name card/20261219_104017.jpg,0,negative,validation,capture_20261219_1040
+dataset/negative/name card/20261219_104022.jpg,0,negative,validation,capture_20261219_1040
+dataset/negative/name card/20261219_104033.jpg,0,negative,validation,capture_20261219_1040
+dataset/negative/one side opened wrench/20261219_230741.jpg,0,negative,validation,capture_20261219_2307
+dataset/negative/one side opened wrench/20261219_230758.jpg,0,negative,validation,capture_20261219_2307
+dataset/negative/purse/20261219_103636.jpg,0,negative,validation,capture_20261219_1036
+dataset/negative/purse/20261219_230613.jpg,0,negative,validation,capture_20261219_2306
+dataset/negative/purse/20261219_230615.jpg,0,negative,validation,capture_20261219_2306
+dataset/negative/purse/20261219_230617.jpg,0,negative,validation,capture_20261219_2306
+dataset/negative/purse/20261219_230619.jpg,0,negative,validation,capture_20261219_2306
+dataset/negative/purse/20261219_230632.jpg,0,negative,validation,capture_20261219_2306
+dataset/negative/purse/20261219_230638.jpg,0,negative,validation,capture_20261219_2306
+dataset/negative/purse/20261219_230716.jpg,0,negative,validation,capture_20261219_2307
+dataset/negative/purse/20261219_230719.jpg,0,negative,validation,capture_20261219_2307
+dataset/negative/purse/20261219_230724.jpg,0,negative,validation,capture_20261219_2307
+dataset/negative/purse/20261219_230727.jpg,0,negative,validation,capture_20261219_2307
+dataset/negative/purse/20261219_230731.jpg,0,negative,validation,capture_20261219_2307
+dataset/negative/purse/20261220_104100 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104101 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104103 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104105 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104106 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104107 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104120 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104120(0) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104121 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104122 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104123 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104125 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104126 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104127 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104131 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104133 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104134 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104136 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104137 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104137(0) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104137(1) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104137(2) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104138 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104138(0) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104138(1) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104139 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104139(0) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104141 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104141(0) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104142 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104142(0) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104142(1) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104142(2) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104142(3) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104143 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104143(0) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104143(1) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104143(2) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104143(3) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104144 (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104144(0) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104144(1) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/negative/purse/20261220_104144(2) (1).jpg,0,negative,validation,capture_20261220_1041
+dataset/with wrench/20261218_224659.jpg,1,with wrench,validation,capture_20261218_2246
+dataset/with wrench/20261219_000505.jpg,1,with wrench,validation,capture_20261219_0005
+dataset/with wrench/20261219_000512.jpg,1,with wrench,validation,capture_20261219_0005
+dataset/with wrench/20261219_001100.jpg,1,with wrench,validation,capture_20261219_0011
+dataset/with wrench/20261219_001105.jpg,1,with wrench,validation,capture_20261219_0011
+dataset/with wrench/20261219_001109.jpg,1,with wrench,validation,capture_20261219_0011
+dataset/with wrench/20261219_001115.jpg,1,with wrench,validation,capture_20261219_0011
+dataset/with wrench/20261219_001125.jpg,1,with wrench,validation,capture_20261219_0011
+dataset/with wrench/20261219_001130.jpg,1,with wrench,validation,capture_20261219_0011
+dataset/with wrench/20261219_001134.jpg,1,with wrench,validation,capture_20261219_0011
+dataset/with wrench/20261219_001136.jpg,1,with wrench,validation,capture_20261219_0011
+dataset/with wrench/20261219_001140.jpg,1,with wrench,validation,capture_20261219_0011
+dataset/with wrench/20261219_103704.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103710.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103716.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103719.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103726.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103730.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103735.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103738.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103740.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103744.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103747.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_103748.jpg,1,with wrench,validation,capture_20261219_1037
+dataset/with wrench/20261219_104000.jpg,1,with wrench,validation,capture_20261219_1040
+dataset/with wrench/20261219_104002.jpg,1,with wrench,validation,capture_20261219_1040
+dataset/with wrench/20261219_104004.jpg,1,with wrench,validation,capture_20261219_1040
+dataset/with wrench/20261219_104009.jpg,1,with wrench,validation,capture_20261219_1040
+dataset/with wrench/20261219_104759.jpg,1,with wrench,validation,capture_20261219_1047
+dataset/with wrench/20261219_104802.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104804.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104806.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104807.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104809.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104811.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104814.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104817.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104819.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104821.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104823.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104824.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104826.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104827.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104829.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104830.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104832.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104834.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104837.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104858.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104859.jpg,1,with wrench,validation,capture_20261219_1048
+dataset/with wrench/20261219_104901.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104904.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104905.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104907.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104910.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104911.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104913.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104917.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104919.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104921.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104923.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104925.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104928.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104930.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104931.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104934.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104936.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104938.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104941.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104943.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104944.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104946.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104948.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104953.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104955.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_104957.jpg,1,with wrench,validation,capture_20261219_1049
+dataset/with wrench/20261219_105301.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105304.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105308.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105310.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105313.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105315.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105318.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105321.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105323.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105326.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105329.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105331.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105333.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105336.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105339.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105341.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105343.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105345.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105347.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105349.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105352.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105354.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105356.jpg,1,with wrench,validation,capture_20261219_1053
+dataset/with wrench/20261219_105359.jpg,1,with wrench,validation,capture_20261219_1053

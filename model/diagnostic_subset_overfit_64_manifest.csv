@@ -1,0 +1,65 @@
+path,label,class_name,split,capture_group
+dataset/negative/background/20261219_101913.jpg,0,negative,train,6
+dataset/negative/background/20261219_104010.jpg,0,negative,train,8
+dataset/negative/background/20261219_104024.jpg,0,negative,train,8
+dataset/negative/background/20261219_104026.jpg,0,negative,train,8
+dataset/negative/background/20261219_114255.jpg,0,negative,train,14
+dataset/negative/background/20261219_114322.jpg,0,negative,train,14
+dataset/negative/background/20261219_114332(0).jpg,0,negative,train,14
+dataset/negative/background/20261219_114440.jpg,0,negative,train,14
+dataset/negative/background/20261219_114452.jpg,0,negative,train,14
+dataset/negative/background/20261219_124418_009_saved.jpg,0,negative,train,18
+dataset/negative/background/20261219_124424_011_saved.jpg,0,negative,train,18
+dataset/negative/background/20261219_124452_022_saved.jpg,0,negative,train,18
+dataset/negative/background/20261219_124500_017_saved.jpg,0,negative,train,18
+dataset/negative/background/20261219_124524_005_saved.jpg,0,negative,train,18
+dataset/negative/background/20261219_124637_016_saved.jpg,0,negative,train,18
+dataset/negative/background/20261219_124643_007_saved.jpg,0,negative,train,18
+dataset/negative/background/20261219_124643_015_saved.jpg,0,negative,train,18
+dataset/negative/background/20261219_124653_007_saved.jpg,0,negative,train,18
+dataset/negative/background/20261219_124653_011_saved.jpg,0,negative,train,18
+dataset/negative/hand/20261219_114644.jpg,0,negative,train,14
+dataset/negative/hand/20261219_114647(0).jpg,0,negative,train,14
+dataset/negative/hand/20261219_114655.jpg,0,negative,train,14
+dataset/negative/hand/20261219_114657.jpg,0,negative,train,14
+dataset/negative/hand/20261219_114702.jpg,0,negative,train,14
+dataset/negative/laptop charger/20261219_103648.jpg,0,negative,train,8
+dataset/negative/laptop charger/20261219_114504.jpg,0,negative,train,14
+dataset/negative/name card/20261219_001034.jpg,0,negative,train,4
+dataset/negative/name card/20261219_104017.jpg,0,negative,train,8
+dataset/negative/name card/20261219_104022.jpg,0,negative,train,8
+dataset/negative/name card/20261219_104033.jpg,0,negative,train,8
+dataset/negative/phone cover/20261219_104212.jpg,0,negative,train,9
+dataset/negative/purse/20261219_103636.jpg,0,negative,train,8
+dataset/with wrench/20261219_000725.jpg,1,with wrench,train,3
+dataset/with wrench/20261219_000744.jpg,1,with wrench,train,3
+dataset/with wrench/20261219_000759.jpg,1,with wrench,train,3
+dataset/with wrench/20261219_001100.jpg,1,with wrench,train,4
+dataset/with wrench/20261219_001105.jpg,1,with wrench,train,4
+dataset/with wrench/20261219_001136.jpg,1,with wrench,train,4
+dataset/with wrench/20261219_101656.jpg,1,with wrench,train,6
+dataset/with wrench/20261219_101755.jpg,1,with wrench,train,6
+dataset/with wrench/20261219_101851.jpg,1,with wrench,train,6
+dataset/with wrench/20261219_103747.jpg,1,with wrench,train,8
+dataset/with wrench/20261219_103816.jpg,1,with wrench,train,8
+dataset/with wrench/20261219_103923.jpg,1,with wrench,train,8
+dataset/with wrench/20261219_104303.jpg,1,with wrench,train,9
+dataset/with wrench/20261219_104319.jpg,1,with wrench,train,9
+dataset/with wrench/20261219_104425.jpg,1,with wrench,train,9
+dataset/with wrench/20261219_104832.jpg,1,with wrench,train,10
+dataset/with wrench/20261219_104907.jpg,1,with wrench,train,10
+dataset/with wrench/20261219_104955.jpg,1,with wrench,train,10
+dataset/with wrench/20261219_105015.jpg,1,with wrench,train,10
+dataset/with wrench/20261219_105245.jpg,1,with wrench,train,11
+dataset/with wrench/20261219_105252.jpg,1,with wrench,train,11
+dataset/with wrench/20261219_105333.jpg,1,with wrench,train,11
+dataset/with wrench/20261219_105354.jpg,1,with wrench,train,11
+dataset/with wrench/20261219_110112.jpg,1,with wrench,train,13
+dataset/with wrench/20261219_110113.jpg,1,with wrench,train,13
+dataset/with wrench/20261219_110321.jpg,1,with wrench,train,13
+dataset/with wrench/20261219_115307(1).jpg,1,with wrench,train,15
+dataset/with wrench/20261219_115307(2).jpg,1,with wrench,train,15
+dataset/with wrench/20261219_115347.jpg,1,with wrench,train,15
+dataset/with wrench/20261219_115945.jpg,1,with wrench,train,16
+dataset/with wrench/20261219_115956.jpg,1,with wrench,train,16
+dataset/with wrench/20261219_120100(0).jpg,1,with wrench,train,16

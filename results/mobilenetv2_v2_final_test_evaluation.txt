@@ -1,0 +1,26 @@
+MobileNetV2 V2 Final Independent Test Evaluation
+================================================
+Model: model/mobilenetv2_candidate_v2_updated.keras
+Manifest: model/train_val_manifest_updated.csv
+Evaluation split: Testing only
+Classification threshold: 0.65
+
+Test sample count: 237
+Negative test samples: 136
+Positive test samples: 101
+
+Test Accuracy: 0.970464
+Precision: 0.943396
+Recall: 0.990099
+F1-score: 0.966184
+ROC-AUC: 0.999418
+
+Confusion Matrix (rows=true, columns=predicted):
+                 Predicted Negative  Predicted With Wrench
+True Negative                 130                        6
+True With Wrench                1                      100
+
+True Positives: 100
+True Negatives: 130
+False Positives: 6
+False Negatives: 1

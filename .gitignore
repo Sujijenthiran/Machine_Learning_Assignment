@@ -1,0 +1,17 @@
+
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+
+dataset/
+uploads/
+
+*.backup_*
+*.bak
+
+.DS_Store
+Thumbs.db
+
+model/*.keras

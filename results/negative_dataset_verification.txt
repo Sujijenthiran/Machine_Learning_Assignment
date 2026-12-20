@@ -1,0 +1,21 @@
+Negative Dataset Verification Report
+
+Folder-wise image counts:
+background: 605
+gear: 96
+hand: 59
+laptop: 3
+laptop charger: 3
+name card: 7
+one side opened wrench: 68
+phone cover: 1
+purse: 70
+
+Total Negative images: 912
+Duplicate filename groups: 0
+Duplicate filename extra occurrences: 0
+Corrupted/unreadable images: 0
+
+Duplicate filenames: none
+
+Corrupted/unreadable images: none

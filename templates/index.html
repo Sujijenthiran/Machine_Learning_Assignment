@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Double Open-End Wrench Detection</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #101827;
+            color: white;
+            padding: 30px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #aab7c5;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .camera-screen {
+            width: 100%;
+            background: #080e18;
+            border-radius: 10px;
+            min-height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .camera-screen img {
+            width: 100%;
+            display: none;
+        }
+
+        .placeholder {
+            color: #94a3b8;
+            text-align: center;
+            padding: 30px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 12px 5px 0 0;
+        }
+
+        .start {
+            background: #16a34a;
+            color: white;
+        }
+
+        .stop {
+            background: #dc2626;
+            color: white;
+        }
+
+        .predict {
+            background: #0284c7;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        .status {
+            margin-top: 15px;
+            color: #facc15;
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 18px;
+            background: #0f172a;
+            border-radius: 8px;
+        }
+
+        .result p {
+            margin: 10px 0;
+        }
+
+        input[type="file"] {
+            margin: 15px 0;
+            max-width: 100%;
+        }
+
+        .upload-result {
+            margin-top: 20px;
+            color: #4ade80;
+        }
+
+        @media(max-width: 750px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Double Open-End Wrench Detection System</h1>
+    <p>AI-Based Real-Time Object Recognition</p>
+</header>
+
+<div class="dashboard">
+
+    <!-- Webcam Section -->
+    <div class="card">
+
+        <h2>Live Webcam Detection</h2>
+
+        <div class="camera-screen">
+
+            <div class="placeholder" id="placeholder">
+                Camera is currently OFF
+            </div>
+
+            <img id="video" src="" alt="Live Camera">
+
+        </div>
+
+        <button class="start" onclick="startCamera()">
+            Start Camera
+        </button>
+
+        <button class="stop" onclick="stopCamera()">
+            Stop Camera
+        </button>
+
+        <div class="status" id="status">
+            Status: Camera OFF
+        </div>
+
+        <div class="result">
+            <h3>Detection Information</h3>
+            <p>Prediction: <span id="prediction">Waiting...</span></p>
+            <p>Confidence: <span id="confidence">--</span></p>
+        </div>
+
+    </div>
+
+
+    <!-- Image Upload Section -->
+    <div class="card">
+
+        <h2>Upload Image Detection</h2>
+
+        <form action="/" method="POST" enctype="multipart/form-data">
+
+            <p>Select a Wrench Image</p>
+
+            <input
+                type="file"
+                name="file"
+                accept="image/*"
+                required
+            >
+
+            <br>
+
+            <button class="predict" type="submit">
+                Predict Image
+            </button>
+
+        </form>
+
+        {% if prediction %}
+
+        <div class="upload-result">
+
+            <h3>Prediction Result</h3>
+
+            <p>Class: {{ "DOUBLE OPEN-END WRENCH" if prediction == "with wrench" else "NO DOUBLE OPEN-END WRENCH" }}</p>
+
+            <p>Confidence: {{ "%.2f"|format(confidence) }}%</p>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+
+<script>
+
+    let predictionPollingInterval = null;
+
+    async function updatePredictionStatus() {
+
+        try {
+
+            const response = await fetch("/prediction_status");
+
+            if (!response.ok) {
+                throw new Error("Could not read the latest prediction");
+            }
+
+            const data = await response.json();
+            const prediction = document.getElementById("prediction");
+            const confidence = document.getElementById("confidence");
+
+            prediction.innerText = data.prediction;
+            prediction.style.color = data.prediction === "NO DOUBLE OPEN-END WRENCH"
+                ? "#f87171"
+                : data.prediction === "DOUBLE OPEN-END WRENCH"
+                    ? "#4ade80"
+                    : "#facc15";
+            confidence.innerText = data.ready
+                ? `${data.confidence.toFixed(2)}%`
+                : "--";
+
+        } catch (error) {
+
+            console.error("Prediction status update failed:", error);
+
+        }
+
+    }
+
+
+    async function startCamera() {
+
+        const status = document.getElementById("status");
+        const video = document.getElementById("video");
+        const placeholder = document.getElementById("placeholder");
+
+        try {
+
+            status.innerText = "Starting Camera...";
+
+            const response = await fetch("/start_camera", {
+                method: "POST"
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(data.message || "Camera error");
+            }
+
+            video.src = "/video_feed?t=" + Date.now();
+
+            video.style.display = "block";
+            placeholder.style.display = "none";
+
+            status.innerText = "Status: Camera ON";
+
+            if (predictionPollingInterval !== null) {
+                clearInterval(predictionPollingInterval);
+            }
+            await updatePredictionStatus();
+            predictionPollingInterval = setInterval(
+                updatePredictionStatus, 250
+            );
+
+        } catch (error) {
+
+            status.innerText = "Error: " + error.message;
+
+        }
+
+    }
+
+
+    async function stopCamera() {
+
+        const status = document.getElementById("status");
+        const video = document.getElementById("video");
+        const placeholder = document.getElementById("placeholder");
+
+        if (predictionPollingInterval !== null) {
+            clearInterval(predictionPollingInterval);
+            predictionPollingInterval = null;
+        }
+
+        video.src = "";
+        video.style.display = "none";
+        placeholder.style.display = "block";
+
+        try {
+
+            const response = await fetch("/stop_camera", {
+                method: "POST"
+            });
+
+            const data = await response.json();
+
+            status.innerText = data.status === "Camera stopped"
+                ? "Status: Camera OFF"
+                : data.status;
+
+        } catch (error) {
+
+            status.innerText = "Error stopping camera";
+
+        }
+
+        const prediction = document.getElementById("prediction");
+        prediction.innerText = "Waiting...";
+        prediction.style.color = "";
+        document.getElementById("confidence").innerText = "--";
+
+    }
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "diagnostic": "64-image training-subset overfit check",
+  "data_scope": "Existing manifest rows where split=train only; no validation/test images loaded",
+  "subset_counts": {
+    "negative": 32,
+    "with wrench": 32
+  },
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "preprocessing": "RGB decode; resize 224x224; float32 / 255.0; augmentation disabled",
+  "epochs_completed": 50,
+  "batch_size": 16,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "final_inference_mode_training_subset_loss": 0.5099231600761414,
+  "final_training_subset_accuracy": 0.78125,
+  "per_class": {
+    "negative": {
+      "precision": 0.78125,
+      "recall": 0.78125,
+      "f1-score": 0.78125,
+      "support": 32
+    },
+    "with wrench": {
+      "precision": 0.78125,
+      "recall": 0.78125,
+      "f1-score": 0.78125,
+      "support": 32
+    }
+  },
+  "confusion_matrix_true_rows_predicted_columns_label_order_0_1": [
+    [
+      25,
+      7
+    ],
+    [
+      7,
+      25
+    ]
+  ],
+  "prediction_threshold": 0.5,
+  "outputs": {
+    "model": "model\\diagnostic_subset_overfit_64.keras",
+    "history": "model\\diagnostic_subset_overfit_64_history.csv",
+    "report": "model\\diagnostic_subset_overfit_64_report.json",
+    "manifest": "model\\diagnostic_subset_overfit_64_manifest.csv",
+    "predictions": "model\\diagnostic_subset_overfit_64_predictions.csv"
+  }
+}

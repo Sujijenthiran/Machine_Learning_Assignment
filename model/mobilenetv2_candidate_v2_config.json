@@ -1,0 +1,61 @@
+{
+  "architecture": "MobileNetV2",
+  "weights": "imagenet",
+  "include_top": false,
+  "class_mapping": {
+    "negative": 0,
+    "with wrench": 1
+  },
+  "manifest_path": "model\\train_val_manifest.csv",
+  "used_splits": [
+    "train",
+    "validation"
+  ],
+  "test_images_loaded_or_evaluated": false,
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "preprocessing": {
+    "decode": "RGB, 3 channels",
+    "resize": "tf.image.resize_with_pad (aspect ratio preserved)",
+    "resize_size": [
+      224,
+      224
+    ],
+    "pixel_values_before_model": "MobileNetV2 preprocess_input output [-1,1]",
+    "preprocess_function": "tf.keras.applications.mobilenet_v2.preprocess_input",
+    "future_inference_helper": "model/mobilenetv2_preprocessing.py"
+  },
+  "augmentation": {
+    "training_only": true,
+    "horizontal_flip": true,
+    "rotation_factor": 0.06,
+    "zoom_factor": 0.08,
+    "fill_mode": "reflect"
+  },
+  "batch_size": 16,
+  "head_epochs_max": 30,
+  "fine_tune_epochs_max": 15,
+  "fine_tuning_performed": true,
+  "fine_tuning_selected_for_candidate": false,
+  "selected_phase": "frozen_backbone",
+  "fine_tune_layers": 30,
+  "fine_tune_batch_normalization": false,
+  "head_learning_rate": 0.001,
+  "fine_tune_learning_rate": 1e-05,
+  "classification_threshold": 0.5,
+  "best_validation_loss": 0.37218156456947327,
+  "head_best_validation_loss": 0.37218156456947327,
+  "validation_constant_prevalence_baseline_loss": 0.6873058258549658,
+  "seed": 42,
+  "train_counts": {
+    "negative": 519,
+    "with wrench": 475
+  },
+  "validation_counts": {
+    "negative": 118,
+    "with wrench": 95
+  }
+}

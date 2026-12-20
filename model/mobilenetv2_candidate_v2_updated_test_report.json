@@ -1,0 +1,35 @@
+{
+  "split": "testing",
+  "threshold": 0.5,
+  "class_names": [
+    "negative",
+    "with wrench"
+  ],
+  "classification_report": {
+    "negative": {
+      "precision": 0.9923076923076923,
+      "recall": 0.9485294117647058,
+      "f1-score": 0.9699248120300752,
+      "support": 136.0
+    },
+    "with wrench": {
+      "precision": 0.9345794392523364,
+      "recall": 0.9900990099009901,
+      "f1-score": 0.9615384615384616,
+      "support": 101.0
+    },
+    "accuracy": 0.9662447257383966,
+    "macro avg": {
+      "precision": 0.9634435657800144,
+      "recall": 0.969314210832848,
+      "f1-score": 0.9657316367842683,
+      "support": 237.0
+    },
+    "weighted avg": {
+      "precision": 0.9677062004992917,
+      "recall": 0.9662447257383966,
+      "f1-score": 0.9663508820737335,
+      "support": 237.0
+    }
+  }
+}
